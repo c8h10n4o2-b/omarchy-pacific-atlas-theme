@@ -8,7 +8,7 @@ A dark [Omarchy](https://omarchy.org/) theme in ocean teal, aged chart paper and
 
 From a machine that can access this repository:
 
-    omarchy theme install git@github.com:c8h10n4o2-b/omarchy-pacific-atlas-theme.git
+    omarchy theme install https://github.com/c8h10n4o2-b/omarchy-pacific-atlas-theme.git
 
 The theme includes four wallpapers at **5120 × 1440** (32:9): *The Crossing*, *The Windward Passage*, *The Channel and the Isles*, and *The Grand Banks*. Other aspect ratios may crop the artwork.
 
