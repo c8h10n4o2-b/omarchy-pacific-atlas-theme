@@ -16,3 +16,12 @@ The theme includes four wallpapers at **5120 × 1440** (32:9): *The Crossing*, *
 
 - Scan collection: [8,113 High Resolution Map Scans, Internet Archive](https://archive.org/details/8000-highres-map-scans-pd). The source archive is not redistributed in this repository.
 - Coastlines: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), public-domain 1:50m cartographic data. The mosaics are decorative and not for navigation.
+
+## Standard widescreen editions
+
+The four wallpapers are also available in native **16:9**, with layouts
+recomposed for **3840 × 2160** and **1920 × 1080**. Download both sizes
+from the [16:9 wallpaper pack](../../releases/tag/v1.0.0). The installed
+theme keeps the four 32:9 originals; use any of the 16:9 files as a
+background without changing the theme palette. Source scan filenames
+for those editions are in [standard-edition-sources.json](standard-edition-sources.json).
